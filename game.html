@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8" />
+<title>أديال الملوك - اللعبة</title>
+<style>
+  body {
+    margin: 0;
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+  #game-container {
+    width: 800px;
+    height: 600px;
+    margin: 20px auto;
+    background: #222;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #e94560;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+  <h1>أديال الملوك</h1>
+  <div id="game-container"></div>
+  <button id="nextLevelBtn">التالي</button>
+  <button id="buyCoinsBtn">شحن عملات</button>
+  <p id="coinsCount">العملات: 0</p>
+
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3/dist/phaser.min.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

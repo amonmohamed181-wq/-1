@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+.hero {
+  max-width: 400px;
+  margin: 0 auto;
+  background: rgba(0,0,0,0.7);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input, button {
+  width: 80%;
+  padding: 10px;
+  margin: 10px auto;
+  display: block;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  background-color: #e94560;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d42e48;
+}
+
+#message {
+  color: #f0c987;
+  margin-top: 15px;
+  min-height: 20px;
+}
